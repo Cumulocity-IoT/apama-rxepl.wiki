@@ -141,7 +141,7 @@ Observable.fromValues([Fruit("apple", 1), Fruit("banana", 2), Fruit("apple", 3)]
 ```
 See also: [GroupBy](#groupby), [GroupByWindow](#groupbywindow)
 
-<a name="groupbywindow" href="#groupbywindow">#</a> .**groupByWindow**(*`trigger:` [IObservable](#iobservable)*) returns [IObservable](#iobservable)<[IObservable](#iobservable)\<[T](/docs#wild-card-notation)>> [<>](/src/rx/operators/GroupBy.mon  "Source")
+<a name="groupbywindow" href="#groupbywindow">#</a> .**groupByWindow**(*`trigger:` [IObservable](#iobservable)*) returns [IObservable](#iobservable)<[IObservable](#iobservable)\<[T](/docs#wild-card-notation)>> [<>](/src/rx/operators/Window.mon  "Source")
 
 Put each value into the current observable window. The observable windows are sent on the resulting [IObservable](#iobservable). The provided `trigger` determines when a new window is created.
 
@@ -168,7 +168,7 @@ Observable.create(source)
 ```
 See also: [WindowTime](#windowtime), [WindowCount](#windowcount), [WindowTimeOrCount](#windowtimeorcount), [GroupBy](#groupby)
 
-<a name="windowtime" href="#windowtime">#</a> .**windowTime**(*`seconds:` float*) returns [IObservable](#iobservable)<[IObservable](#iobservable)\<[T](/docs#wild-card-notation)>> [<>](/src/rx/operators/GroupBy.mon  "Source")
+<a name="windowtime" href="#windowtime">#</a> .**windowTime**(*`seconds:` float*) returns [IObservable](#iobservable)<[IObservable](#iobservable)\<[T](/docs#wild-card-notation)>> [<>](/src/rx/operators/Window.mon  "Source")
 
 Put each value into the current observable window. The observable windows are sent on the resulting [IObservable](#iobservable). A new window is created every x seconds (starting when the subscription begins).
 
