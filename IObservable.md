@@ -1,4 +1,4 @@
-# IObservable [<>](/src/rx/interfaces/IObservable.mon)
+# IObservable [<>](src/rx/interfaces/IObservable.mon)
 
 IObservable is the interface returned by most RxEPL operators. 
 Unless otherwise stated all methods on this interface return an IObservable, this provides [Method Chaining](https://en.wikipedia.org/wiki/Method_chaining).
